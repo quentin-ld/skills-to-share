@@ -146,14 +146,16 @@ open — not how big it is.
 ## Which register wins
 
 The guide governs documents and quoted text: em dashes for a break in the flow,
-straight apostrophes, straight double quotation marks. The humanizer pass governs
+straight apostrophes, straight double quotation marks. The `humanizer` lists govern
 prose habit: a dash used as a universal connector is a tell, and stacked
 punctuation is rationed. Both hold at once — documentation punctuation is house
 style, and the habit of reaching for the same mark is the tell.
 
 ## The pass that takes the machine out
 
-Draft, then run the pass that matches the language. Its lists are not restated here. Name the pass in the summary of anything you write about the text
+Draft, then run the pass that matches the language: `humanizer` for an English
+text, `humaniseur-fr` for a French one. Their lists are theirs and are not
+restated here. Name the pass in the summary of anything you write about the text
 — `reviewer` and `qa` record whether it ran, on any change that adds or rewrites
 a sentence or more of reader-visible prose.
 
